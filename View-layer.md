@@ -8,6 +8,11 @@ Bản ghi của bảng ir.ui.view record có 3 trường (fields): name, model, 
 
 The most important field is **arch**, as it contains the view definition, highlighted in the XML code listed previously. The <form> tag defines the view type, and in this case contains three fields. We added the readonly attribute to the active field, to make it read-only in the user interface.
 
+We can see that business document views usually use three main areas: the header status bar, the sheet for the main content, and a bottom communication section, also known as chatter.
+
+Chúng ta có thể thấy rằng phần views thường có 3 phần chính: thanh trạng thái header, sheet chứa nội dung chính, và phần giao tiếp bên dưới - thường được biết tới với tên gọi là chatter. 
+
+
 
 
 
